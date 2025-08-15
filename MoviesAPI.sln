@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36105.17 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoviesAPI", "MoviesAPI\MoviesAPI.csproj", "{65236AA8-A5D8-422A-B7DB-7E83C9898BED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{65236AA8-A5D8-422A-B7DB-7E83C9898BED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65236AA8-A5D8-422A-B7DB-7E83C9898BED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65236AA8-A5D8-422A-B7DB-7E83C9898BED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65236AA8-A5D8-422A-B7DB-7E83C9898BED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4CAAF82C-594F-4E39-A60C-4DF2984FF269}
+	EndGlobalSection
+EndGlobal
